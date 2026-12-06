@@ -1,0 +1,52 @@
+:root{--bg:#f7f4ef;--card:#fff;--text:#33302c;--muted:#6f6a63;--accent:#5c7a68;--accent-dark:#46604f;--line:#e4ded4;--radius:18px}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font-family:Inter,system-ui,sans-serif;line-height:1.65}
+.wrap{width:min(1080px,calc(100% - 40px));margin:0 auto}
+header{position:sticky;top:0;z-index:10;background:rgba(247,244,239,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;min-height:72px;gap:20px}
+.logo{font-family:Lora,serif;font-size:1.2rem;font-weight:600;color:var(--text);text-decoration:none}
+.nav-links{display:flex;align-items:center;gap:22px}
+.nav-links a{color:var(--muted);text-decoration:none;font-size:.95rem}
+.nav-links a:hover{color:var(--accent-dark)}
+.btn{display:inline-block;padding:13px 26px;background:var(--accent);color:#fff;border-radius:999px;text-decoration:none;font-weight:600;transition:background .2s}
+.btn:hover{background:var(--accent-dark)}
+.btn-outline{background:transparent;color:var(--accent-dark);border:1.5px solid var(--accent)}
+.btn-outline:hover{background:rgba(92,122,104,.1)}
+.hero{padding:90px 0 80px;display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center}
+.eyebrow{display:inline-block;margin-bottom:18px;padding:7px 14px;background:#e9efe9;color:var(--accent-dark);border-radius:999px;font-size:.82rem;font-weight:600;letter-spacing:.04em;text-transform:uppercase}
+h1{font-family:Lora,serif;font-size:clamp(2.3rem,5vw,3.7rem);line-height:1.1;margin:0 0 22px}
+.lead{font-size:1.1rem;color:var(--muted);max-width:540px;margin:0 0 30px}
+.hero-actions{display:flex;flex-wrap:wrap;gap:14px;margin-bottom:28px}
+.hero-note{font-size:.9rem;color:var(--muted)}
+.hero-photo{min-height:420px;border-radius:28px;background:linear-gradient(135deg,rgba(92,122,104,.25),rgba(92,122,104,.05)),url("../images/hero.jpg") center/cover;border:1px solid var(--line)}
+section{padding:78px 0}
+.section-head{max-width:680px;margin-bottom:42px}
+h2{font-family:Lora,serif;font-size:clamp(1.8rem,3vw,2.4rem);margin:0 0 14px}
+.section-head p{color:var(--muted);margin:0}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:30px}
+.card h3{margin:0 0 10px;font-size:1.15rem}
+.card p{margin:0;color:var(--muted);font-size:.97rem}
+.about{display:grid;grid-template-columns:.9fr 1.1fr;gap:48px;align-items:center}
+.about-photo{width:100%;min-height:440px;object-fit:cover;border-radius:28px;border:1px solid var(--line)}
+.about ul{padding-left:18px;color:var(--muted)}
+.about li{margin-bottom:10px}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;counter-reset:step}
+.step{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:30px;counter-increment:step}
+.step::before{content:counter(step);display:inline-flex;align-items:center;justify-content:center;width:38px;height:38px;margin-bottom:16px;border-radius:50%;background:#e9efe9;color:var(--accent-dark);font-weight:700}
+.price{background:var(--accent-dark);color:#fff;border-radius:28px;padding:54px 40px;display:grid;grid-template-columns:1fr auto;gap:30px;align-items:center}
+.price h2,.price p{color:#fff}
+.price .amount{font-family:Lora,serif;font-size:2.6rem;font-weight:600}
+.price .btn{background:#fff;color:var(--accent-dark)}
+.faq details{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:20px 24px;margin-bottom:12px}
+.faq summary{cursor:pointer;font-weight:600}
+.faq p{color:var(--muted);margin:14px 0 0}
+.contact{background:#fff;border-top:1px solid var(--line)}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+.contact-info{color:var(--muted)}
+.contact-info a{color:var(--accent-dark)}
+.calendly{min-height:640px;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.calendly iframe{width:100%;height:100%;border:0;min-height:640px}
+footer{padding:34px 0;border-top:1px solid var(--line);color:var(--muted);font-size:.88rem}
+.footer-inner{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+@media(max-width:860px){.nav-links{display:none}.hero,.about,.contact-grid{grid-template-columns:1fr}.hero{padding:60px 0}.cards,.steps{grid-template-columns:1fr}.price{grid-template-columns:1fr;text-align:center}}
