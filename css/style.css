@@ -8,7 +8,7 @@ header{position:sticky;top:0;z-index:10;background:rgba(247,244,239,.92);backdro
 .nav-links{display:flex;align-items:center;gap:22px}
 .nav-links a{color:var(--muted);text-decoration:none;font-size:.95rem}
 .nav-links a:hover{color:var(--accent-dark)}
-.btn{display:inline-block;padding:13px 26px;background:var(--accent);color:#fff;border-radius:999px;text-decoration:none;font-weight:600;transition:background .2s}
+.btn{display:inline-block;padding:10px 22px;background:var(--accent);color:#fff;border-radius:999px;text-decoration:none;font-weight:600;transition:background .2s}
 .btn:hover{background:var(--accent-dark)}
 .btn-outline{background:transparent;color:var(--accent-dark);border:1.5px solid var(--accent)}
 .btn-outline:hover{background:rgba(92,122,104,.1)}
@@ -49,4 +49,5 @@ h2{font-family:Lora,serif;font-size:clamp(1.8rem,3vw,2.4rem);margin:0 0 14px}
 .calendly iframe{width:100%;height:100%;border:0;min-height:640px}
 footer{padding:34px 0;border-top:1px solid var(--line);color:var(--muted);font-size:.88rem}
 .footer-inner{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
-@media(max-width:860px){.nav-links{display:none}.hero,.about,.contact-grid{grid-template-columns:1fr}.hero{padding:60px 0}.cards,.steps{grid-template-columns:1fr}.price{grid-template-columns:1fr;text-align:center}}
+@media(max-width:860px){.nav-links{display:none}.hero,.about,.contact-grid{grid-template-columns:1fr}.hero{padding:60px 0}.cards,.steps{grid-template-columns:1fr}.price{grid-template-columns:1fr;text-align:center}.about-photo{display:none}}
+@media(max-width:600px){.wrap{width:calc(100% - 24px)}h1{font-size:2.1rem}section{padding:48px 0}.btn{padding:5px 17px;font-size:.95rem}}
