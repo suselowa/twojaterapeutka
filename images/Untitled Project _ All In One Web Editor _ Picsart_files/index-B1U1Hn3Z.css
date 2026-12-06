@@ -1,0 +1,1 @@
+@layer ds-reset,ds-foundation,ds-subatoms,ds-atoms,ds-molecules,ds-organisms,ds-templates,ds-landing;@layer ds-atoms{.list{display:grid;list-style-type:none}.list-item{min-width:0;min-height:0}}
